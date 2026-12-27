@@ -1,6 +1,6 @@
 <div align="center">
 
-<p> hi please hire me <3 </p>
+<p> hi <3 </p>
 <p>  </p>
 
 
