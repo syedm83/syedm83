@@ -1,7 +1,7 @@
 <div align="center">
 
-<p> Hi there 👋, I’m Manahil  </p>
-<p> I love building fun apps from scratch! </p>
+<p> hi please hire me <3 </p>
+<p>  </p>
 
 
 
